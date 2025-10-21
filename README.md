@@ -76,8 +76,8 @@ bash scripts/generate_dataset.sh
 
 ### 3. Training
 
-Example: Train Qwen3-4b with PREPO 32 GPUs:
+Example: Train Qwen2.5-Math-7b with PREPO 32 GPUs:
 ```bash
-bash scripts/qwen3_4b_prepo.sh
+bash scripts/qwen_math_7b_prepo.sh
 ```
 
