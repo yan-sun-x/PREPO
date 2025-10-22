@@ -24,7 +24,7 @@ PREPO improves the data efficiency of RL with verifiable reward by leveraging in
 
 
 ## 🗞️ News
-- **[2025.09.24]** Paper accapted on [NeurIPS 2025 Workshop on Efficient Reasoning](https://neurips.cc/virtual/2025/workshop/109556).
+- **[2025.09.24]** Paper accepted on [NeurIPS 2025 Workshop on Efficient Reasoning](https://neurips.cc/virtual/2025/workshop/109556).
 - **[2025.08.25]** Blog post released: [Stretching the Comfort Zone: Boost Data Efficiency for RL Training with PREPO!](https://yansun-x.notion.site/data-efficiency-prepo).
 
 
