@@ -30,7 +30,7 @@ PREPO improves the data efficiency of RL with verifiable reward by leveraging in
 
 <!-- ---------- -->
 <p align="center">
-  <img src="static/prepo_concept.jpg" alt="PREPO Overview" style="width:90%;"/>
+  <img src="static/concept.jpg" alt="PREPO Overview" style="width:90%;"/>
 </p>
 
 <p align="center"><i>

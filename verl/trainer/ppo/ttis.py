@@ -6,21 +6,6 @@ def select_batch_slice(batch, num):
 
     return selected_batch
 
-# descending order: higher score better
-def select_batch(batch, num, scores, config):
-    selected_indices = torch.argsort(scores, descending=True)[:num]
-    unselected_indices = torch.argsort(scores, descending=True)[num:]
-
-    print(selected_indices)
-    print(unselected_indices)
-    selected_indices = selected_indices.unsqueeze(1) * config.actor_rollout_ref.rollout.n + torch.arange(config.actor_rollout_ref.rollout.n).unsqueeze(0)
-    selected_batch = batch.select_via_index(selected_indices.view(-1))
-
-    unselected_indices = unselected_indices.unsqueeze(1) * config.actor_rollout_ref.rollout.n + torch.arange(config.actor_rollout_ref.rollout.n).unsqueeze(0)
-    unselected_batch = batch.select_via_index(unselected_indices.view(-1))
-
-    return selected_batch, unselected_batch
-
 def filter_zero_advantage(batch, config):
     reward = batch.batch['reward']
     reward = reward.reshape(-1, config.actor_rollout_ref.rollout.n)
